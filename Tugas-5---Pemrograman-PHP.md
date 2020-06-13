@@ -1,5 +1,10 @@
-# Input Form
-Input dalam pemrograman Web dapat dilakukan melalui form dalam halaman HTML. 
+# Modul 4
+### Input Form
+
+Input dalam pemrograman web dapat dilakukan melalui form dalam halaman HTML. **Method Post** mengirimkan variabel ke server dalam bentuk environment variabel yang dikirim ke server (tidak muncul di url). **Method Get** mengirimkan variabel ke server dengan menggabungkannya dengan url. 
+
+### Penanganan Input PHP
+**PHP** dapat menangani variabel input melalui dua macam environment variabel yaitu **$_GET** dan **$_POST**.
 
 # Latihan
 ### Bagian 1
